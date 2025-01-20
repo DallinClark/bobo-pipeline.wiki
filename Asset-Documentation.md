@@ -37,11 +37,11 @@ As you consider whether to make pieces of geo share a shading group or have sepa
 
 To export from Maya, simply select your geo and press the Publish button in the **LnD_Assets** shelf. This will run the model checker to ensure that your model meets the necessary requirements. Then, select the asset and geometry variant that you are exporting to, and press **Publish**. If your publish is successful, you will receive a pop-up dialog with the location of the newly exported USD file.
 
-**Shading** \
+# Shading
 
-# Substance Painter
+Working files for shading should be stored in groups/bobo/shading/"asset name"
 
-## New project dialog
+## Substance Painter new project dialog
 
 - **Template:** PBR - Metallic Roughness Alpha-blend
 - **File:** Select asset USD file, subdivide if needed,\
@@ -50,7 +50,7 @@ To export from Maya, simply select your geo and press the Publish button in the 
 - **Normal Map Format:** OpenGL
 - Check **Use UV Tile workflow**, even if you don't have any UDIMs
 - **Color management:** OpenColorIO \
--**IF PROMPTED ASSOCIATE WITH RELATED FILE IN SHOTGRID**
+- **IF PROMPTED ASSOCIATE WITH RELATED FILE IN SHOTGRID**
 
 ## Initial project setup
 
