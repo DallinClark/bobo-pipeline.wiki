@@ -1,3 +1,5 @@
+# How an asset moves through the pipeline
+
 # Maya
 
 ## Using the model checker
