@@ -47,6 +47,7 @@ To export from Maya, simply select your geo and press the Publish button in the 
 - **Normal Map Format:** OpenGL
 - Check **Use UV Tile workflow**, even if you don't have any UDIMs
 - **Color management:** OpenColorIO
+-**IF PROMPTED ASSOCIATE WITH RELATED FILE IN SHOTGRID**
 
 ## Initial project setup
 
