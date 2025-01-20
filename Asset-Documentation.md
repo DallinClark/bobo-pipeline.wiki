@@ -41,7 +41,7 @@ To export from Maya, simply select your geo and press the Publish button in the 
 ## New project dialog
 
 - **Template:** PBR - Metallic Roughness Alpha-blend
-- **File:** Select asset USD file, subdivide if needed
+- **File:** Select asset USD file, subdivide if needed, /groups/bobo/production/asset/"asset group"/"asset name"/"asset".usd
 - **Document Resolution:** as needed, only hero assets should be 4K, and even then only if needed
 - **Normal Map Format:** OpenGL
 - Check **Use UV Tile workflow**, even if you don't have any UDIMs
