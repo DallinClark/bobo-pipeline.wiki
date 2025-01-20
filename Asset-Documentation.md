@@ -1,7 +1,7 @@
 # How an asset moves through the pipeline
-First, put the new asset into shotgrid. Make sure to include path which should be:\n
- asset/"environment or rigged"/"asset group"/"asset name"
-E.g. /asset/enviroment/forest/bush. 
+First, put the new asset into shotgrid. Make sure to include path which should be:\
+**asset/"environment or rigged"/"asset group"/"asset name"**\
+**E.g. /asset/enviroment/forest/bush.** \
 Also include pipe_name which should be the same as asset name, e.g. bush.
 
 # Maya
