@@ -46,7 +46,7 @@ To export from Maya, simply select your geo and press the Publish button in the 
 - **Document Resolution:** as needed, only hero assets should be 4K, and even then only if needed
 - **Normal Map Format:** OpenGL
 - Check **Use UV Tile workflow**, even if you don't have any UDIMs
-- **Color management:** OpenColorIO
+- **Color management:** OpenColorIO \
 -**IF PROMPTED ASSOCIATE WITH RELATED FILE IN SHOTGRID**
 
 ## Initial project setup
