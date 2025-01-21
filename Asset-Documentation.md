@@ -8,7 +8,7 @@ First, put the new asset into shotgrid. Make sure to include path which should b
 Also include pipe_name which should be the same as asset name, e.g. bush.
 
 # Modeling
-Modeling working files should be saved in groups/bobo/modeling/"asset name"
+Modeling working files should be saved in groups/bobo/"character or modeling"\"asset name". This is up to your lead.
 
 ## Using the model checker
 
