@@ -1,4 +1,4 @@
-# How an asset moves through the pipeline
+# Putting an Asset into shotgrid
 First, put the new asset into shotgrid. Make sure to include path which should be:\
 \
 **asset/"environment or rigged"/"asset group"/"asset name"**\
