@@ -3,7 +3,7 @@ First, put the new asset into shotgrid. Make sure to include path which should b
 \
 **asset/"environment or rigged"/"asset group"/"asset name"**\
 \
-**E.g. /asset/enviroment/forest/bush.** \
+**E.g. /asset/environment/forest/bush.** \
 \
 Also include pipe_name which should be the same as asset name, e.g. bush.
 
