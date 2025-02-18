@@ -35,7 +35,7 @@ As you consider whether to make pieces of geo share a shading group or have sepa
 
 ## Exporting from Maya
 
-To export from Maya, simply select your geo and press the Publish button in the **LnD_Assets** shelf. This will run the model checker to ensure that your model meets the necessary requirements. Then, select the asset and geometry variant that you are exporting to, and press **Publish**. If your publish is successful, you will receive a pop-up dialog with the location of the newly exported USD file.
+To export from Maya, simply select your geo and press the Publish button in the **Bobo_Assets** shelf. This will run the model checker to ensure that your model meets the necessary requirements. Then, select the asset and geometry variant that you are exporting to, and press **Publish**. If your publish is successful, you will receive a pop-up dialog with the location of the newly exported USD file.
 
 # Shading
 
@@ -62,7 +62,6 @@ For each texture set, in the *Texture Set Settings*:
   - **Displacement** can be optionally used alongside the Height map. This gives you more control over which height detail is physical displacement (this map), and which height detail is in the normals (height and normal maps).
 
 If you want physical displacement in viewport, in the Shader Settings, scroll down to *Displacement & Tesselation* and adjust the Scale, Subdivision Count, and Source Channel as needed.
-![2024-10-30_19-30](https://github.com/user-attachments/assets/6ed04613-52b5-419f-b514-afc3080f2105)
 Finally, make sure that your viewport Display View is set to **Rec.709 - Technical**.
 
 ## Export Settings
@@ -107,5 +106,7 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 
 ## Fixing UVs for Unreal
 To fix UVs in Unreal you need to add a Render UV Variant node into the component output node of the asset. This adds a variant that packs the UVs. Double click the component output node and connect a Render UV Variant node to the first input stage. Then save the asset to disk again.
+![2024-10-30_19-30](https://github.com/user-attachments/assets/6ed04613-52b5-419f-b514-afc3080f2105)
+
 
 ![2024-10-30_19-34_1](https://github.com/user-attachments/assets/011ecdf1-0ed8-4fcf-b497-2ea57e5233f4)
