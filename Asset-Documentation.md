@@ -50,7 +50,7 @@ Working files for shading should be stored in groups/bobo/shading/"asset name"
 - **Normal Map Format:** OpenGL
 - Check **Use UV Tile workflow**, even if you don't have any UDIMs
 - **Color management:** OpenColorIO \
-- **Optional: Link file to shotgrid**
+- **Optional: Link file to shotgrid, not needed for batch exports**
 
 ## Initial project setup
 
