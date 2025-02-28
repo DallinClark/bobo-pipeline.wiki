@@ -41,6 +41,10 @@ To export from Maya, simply select your geo and press the Publish button in the 
 
 Working files for shading should be stored in groups/bobo/shading/"asset name"
 
+## Batch Export
+
+Go into houdini and put all assets needed in the batch into "asset reference nodes". You can then use transform nodes to move them and merge them with a merge node. Left click on the merge node and select "Save" then "Current Layer". Make sure to end your batches name with .usd. Then import this file into substance.
+
 ## Substance Painter new project dialog
 
 - **Template:** PBR - Metallic Roughness Alpha-blend
