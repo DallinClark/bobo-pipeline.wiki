@@ -90,10 +90,11 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 
 ## Building an asset in Solaris
 
-1. Open up the asset hipfile, by clicking the **Open Asset** shelftool (you may need to switch to the *Solungeon* desktop). 
+1. Open up bobini in the groups/bobo/pipeline folder
+1. Open up the asset hipfile, by clicking the **Open Asset** shelftool (you may need to switch to the *Bobini* desktop). 
 1. Tab in a **LnD Component Builder** node, which will build the basic network you need (make sure it is the **LnD** version, ***not*** the normal Component Builder).
    <br><img src="https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/157314ca-9a91-49d8-a0c0-bff2ace4ed0e" width="300"/>
-1. Name your geometry variant. Double-click on the name of the **componentgeometryX** node and rename it to be more descriptive of your geometry variant. This can be as simple as **var1** or can be more descriptive of the variation of the geometry (ie **tall**, **spikey**, etc.)
+1. Name your geometry variant, probably "main". Double-click on the name of the **componentgeometryX** node and rename it to be more descriptive of your geometry variant. This can be as simple as **var1** or can be more descriptive of the variation of the geometry (ie **tall**, **spikey**, etc.)
    <br><img src="https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/a0fb2660-792b-4111-b0c7-e01ca9f4443c" width="200"/>
 1. On the Component Geometry node, go to **Advanced** > **Add GeomModelAPI** > **Draw Mode Color** and set the color that this asset should appear as when viewport textures are disabled (such as when animating in Maya).
 1. Dive into the Component Geometry node, and update the filepath on the **import_usd** node at the top of the node tree. **Make sure that your filepath starts with `$HIP/`.**
