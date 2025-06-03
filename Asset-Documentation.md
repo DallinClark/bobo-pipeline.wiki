@@ -107,14 +107,14 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 1. If you have more than one geometry variant, insert a **Component Geometry Variants** node above the **LnD Component Config** node. Then, create additional variant assets using the **LnD Component Geometry**, **LnD Material Library**, and **LnD Component Material** nodes. Make sure that you name your **LnD Component Geometry** nodes and set the **Draw Mode Color** on them.
    <br><img src="https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/bcc8d4a1-c183-4a08-b3e4-8009aba7ba16" width="500"/>
 1. On the **LnD Lookdev** node, position the camera appropriately and set the Cyclorama Width as needed.
-1. in the little box in bottom middle of the screen is where the asset gallery should be (there
-should be small icons of other assets there)
+1. In the little box in bottom middle of the screen is where the asset gallery should be (there should be small icons of other assets there)
 -go to the gear above the asset gallery and click “open asset database file”
 -it will bring up something with a texture and usd (delete everything starting from the end of
 the file path up until where it says “asset/”
 -Select “assetgallery.db” and hit accept
 -it will bring up the correct asset gallery and it should then publish the asset to the gallery
 1. When you are ready to export your asset to the pipe, go to **Caching** on the **Component Output** node and and press **Save to Disk**, then **Add to Asset Gallery**. Your asset will then appear in the **Layout Asset Gallery** tab. If you need to publish changes to your asset, just press **Save to Disk** again.
+1. MAKE SURE TO SAVE EVERYTHING YOU DID, hit ctrl+s
 
 ## Fixing UVs for Unreal
 To fix UVs in Unreal you need to add a Render UV Variant node into the component output node of the asset. This adds a variant that packs the UVs. Double click the component output node and connect a Render UV Variant node to the first input stage. Then save the asset to disk again.
