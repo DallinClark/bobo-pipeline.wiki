@@ -1,3 +1,15 @@
+# Creating a Layout In Maya
+
+Layout tools in Maya are all in the "Bobo_RLO" shelf. To start building a layout, hit the "Create Environment" button(1). This will create the USD stage that the layout it built upon. The enviroment name should match the layout name in shotgrid.
+
+Next, create layout groups to place your assets into, with the Layout Group button(2). Assets inside these groups will be together in the USD layout.
+
+Now, you can reference assets into your scene with the Asset Reference Button(3).
+
+Finally, publish your environment into a usd file suing the Environment Publish Button(4).
+
+![image](https://github.com/user-attachments/assets/7f75f754-665d-4ee9-9865-6c78c8386540)
+
 # Organization
 
 Layouts in Houdini should be organized into USD Groups in the Scene Graph Tree.
