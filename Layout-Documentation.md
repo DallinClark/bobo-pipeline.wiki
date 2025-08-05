@@ -8,7 +8,7 @@ Now, you can reference assets into your scene with the Asset Reference Button(3)
 
 Finally, publish your environment into a usd file suing the Environment Publish Button(4).
 
-![image](https://github.com/user-attachments/assets/7f75f754-665d-4ee9-9865-6c78c8386540)
+<img width="363" height="95" alt="image" src="https://github.com/user-attachments/assets/ff02c74c-9450-4b6d-aed4-62c3931710df" />
 
 # Organization
 
